@@ -1,1 +1,1 @@
-# Study-Path-AI-
+# STUDY_PATH_AI
